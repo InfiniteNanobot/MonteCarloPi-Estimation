@@ -1,0 +1,12 @@
+stages:          # List of stages for jobs, and their order of execution
+  - test
+
+unit-test-job1:   # This job runs in the test stage.
+  stage: test    # It only starts when the job in the build stage completes successfully.
+  image: julia:1.10.3-bookworm
+  script:
+    - julia --version
+    - julia monte_carlo_pi.jl
+  only:
+    - master
+
