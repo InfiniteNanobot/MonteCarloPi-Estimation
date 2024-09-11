@@ -14,7 +14,7 @@ To clone and run this project, you'll need [Git](https://git-scm.com) and [Julia
 
 ```bash
 # Clone this repository
-git clone https://gitlab.com/bornite/MonteCarloPi-Estimation.git
+git clone https://gitlab.com/InfiniteNanobot/MonteCarloPi-Estimation.git
 # Go into the repository
 cd MonteCarloPi-Estimation
 # Install dependencies
