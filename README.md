@@ -10,7 +10,7 @@ The Monte Carlo method is a statistical technique that uses random sampling to s
 
 ## Installation
 
-To clone and run this project, you'll need [Git](https://git-scm.com) and [Julia](https://julialang.org/downloads/) installed on your computer. From your command line:
+To clone and run this project, you'll need [Git](https://git-scm.com) and [Julia](https://julialang.org/downloads/) or [SageMath](https://doc.sagemath.org/html/en/installation/index.html) installed on your computer. From your command line:
 
 ```bash
 # Clone this repository
@@ -28,6 +28,7 @@ Once you have the Julia runtime and the necessary packages installed, you can ru
 ```bash
 julia monte_carlo_pi.jl
 ```
+
 
 This command runs the program and outputs the approximate value of pi.
 
