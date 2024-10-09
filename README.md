@@ -1,8 +1,8 @@
 # MonteCarloPi-Estimation
 
-Monte Carlo Pi Estimation in Julia
+Monte Carlo Pi Estimation in Julia and SageMath.
 
-This project provides a program that uses the Monte Carlo method to estimate the value of pi, written in Julia.
+This project provides a program that uses the Monte Carlo method to estimate the value of pi, written in Julia and SageMath.
 
 ## Project Overview
 
