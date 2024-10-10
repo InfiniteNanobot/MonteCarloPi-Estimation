@@ -28,6 +28,10 @@ Once you have the Julia runtime and the necessary packages installed, you can ru
 ```bash
 julia monte_carlo_pi.jl
 ```
+or
+```bash
+sage monte_carlo_pi.sage
+```
 
 
 This command runs the program and outputs the approximate value of pi.
