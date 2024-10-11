@@ -1,8 +1,8 @@
 # MonteCarloPi-Estimation
 
-Monte Carlo Pi Estimation in Julia
+Monte Carlo Pi Estimation in Julia and SageMath.
 
-This project provides a program that uses the Monte Carlo method to estimate the value of pi, written in Julia.
+This project provides a program that uses the Monte Carlo method to estimate the value of pi, written in Julia and SageMath.
 
 ## Project Overview
 
@@ -10,7 +10,7 @@ The Monte Carlo method is a statistical technique that uses random sampling to s
 
 ## Installation
 
-To clone and run this project, you'll need [Git](https://git-scm.com) and [Julia](https://julialang.org/downloads/) installed on your computer. From your command line:
+To clone and run this project, you'll need [Git](https://git-scm.com) and [Julia](https://julialang.org/downloads/) or [SageMath](https://doc.sagemath.org/html/en/installation/index.html) installed on your computer. From your command line:
 
 ```bash
 # Clone this repository
@@ -28,6 +28,11 @@ Once you have the Julia runtime and the necessary packages installed, you can ru
 ```bash
 julia monte_carlo_pi.jl
 ```
+or
+```bash
+sage monte_carlo_pi.sage
+```
+
 
 This command runs the program and outputs the approximate value of pi.
 
