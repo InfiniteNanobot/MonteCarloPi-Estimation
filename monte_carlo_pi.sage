@@ -14,10 +14,10 @@ def main():
     n = 10**8
     print(f"Estimating pi using Monte Carlo method with {n} iterations:")
     start_time = time.time()
-    pi_estimate = monte_carlo_pi(n)
+    pi_estimate = float(monte_carlo_pi(n))
     end_time = time.time()
-    print(pi_estimate)
-    print(f"{end_time - start_time} seconds elapsed.")
+    print(f"Estimated π: {pi_estimate:.10f}")
+    print(f"Elapsed time: {end_time - start_time:.4f} seconds")
 
 if __name__ == "__main__":
     main()
