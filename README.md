@@ -71,7 +71,7 @@ Build the Mojo container with Podman using the provided Containerfile:
 
 ```bash
 podman build -t montecarlopi-mojo -f Containerfile.mojo .
-podman run --rm montecarlopi-mojo
+podman run --rm -v "$PWD:/workspace:Z" -w /workspace montecarlopi-mojo mojo monte_carlo_pi.mojo
 ```
 
-`Containerfile.mojo` starts from Ubuntu 22.04 and installs the Mojo runtime with `uv`.
+`Containerfile.mojo` starts from Ubuntu 22.04 and installs Mojo in an isolated Python 3.12 virtual environment with `uv`. The repository is mounted into the container when running the program. Optional local CA certificates can be added as `.crt` files under `certs/`.
