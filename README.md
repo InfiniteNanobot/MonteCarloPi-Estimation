@@ -38,7 +38,11 @@ mojo monte_carlo_pi.mojo
 ```
 
 
-This command runs the program and outputs the approximate value of pi.
+Each program reports the estimated value of π and the elapsed time for the calculation.
+
+## Comparing Performance
+
+All three implementations use 100 million iterations and report the time spent estimating π, excluding startup time. Run them on the same machine and runtime environment for a meaningful comparison; results may vary between runs.
 
 ## How to Run Using Docker
 
