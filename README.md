@@ -74,4 +74,4 @@ podman build -t montecarlopi-mojo -f Containerfile.mojo .
 podman run --rm montecarlopi-mojo
 ```
 
-`Containerfile.mojo` uses the official Modular MAX container, which includes the Mojo runtime.
+`Containerfile.mojo` starts from Ubuntu 22.04 and installs the Mojo runtime with `uv`.
