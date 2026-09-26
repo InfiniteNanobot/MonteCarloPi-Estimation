@@ -16,7 +16,7 @@ def monte_carlo_pi(num_samples: Int) -> Float64:
 
 
 def main():
-    var num_samples: Int = 1_000_000
+    var num_samples: Int = 100_000_000
     seed()
     print("Estimating pi using Monte Carlo method with ", num_samples, " iterations:")
     print(monte_carlo_pi(num_samples))
