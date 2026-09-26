@@ -64,3 +64,14 @@ docker run -it --rm montecarlopi-estimation
 This command runs a Docker container using the montecarlopi-estimation image. The container will be automatically deleted after it is stopped.
 
 You can execute the above two commands together by running `./run.sh`.
+
+## How to Run Mojo Using Podman
+
+Build the Mojo container with Podman using the provided Containerfile:
+
+```bash
+podman build -t montecarlopi-mojo -f Containerfile.mojo .
+podman run --rm montecarlopi-mojo
+```
+
+`Containerfile.mojo` uses the official Modular MAX container, which includes the Mojo runtime.
