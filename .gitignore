@@ -1,0 +1,9 @@
+# Local CA certificates used when building Containerfile.mojo
+/certs/*
+!/certs/.gitkeep
+
+# Python and Mojo development artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.mojo_cache/
