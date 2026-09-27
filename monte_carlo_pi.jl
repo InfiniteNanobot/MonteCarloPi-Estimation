@@ -20,17 +20,20 @@ function monte_carlo_pi(n::Int)
 end
 
 function main()
-  n = 10^9
+  n = 10^8
   println("Estimating pi using Monte Carlo method with ", n, " iterations:")
-  println(monte_carlo_pi(n))
+  monte_carlo_pi(1) # Warm up to exclude Julia compilation from the measurement.
+  pi_estimate = 0.0
+  runtime = @elapsed begin
+    pi_estimate = monte_carlo_pi(n)
+  end
+  println("Estimated π: ", round(pi_estimate; digits=10))
+  println("Elapsed time: ", runtime, " seconds")
 end
 
 end
 
 if abspath(PROGRAM_FILE) == @__FILE__
-  runtime = @elapsed begin
-    using .MonteCarloPi
-    MonteCarloPi.main()
-  end
-  print(runtime, " seconds elapsed.\n")
+  using .MonteCarloPi
+  MonteCarloPi.main()
 end

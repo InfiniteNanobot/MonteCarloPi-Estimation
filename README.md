@@ -1,8 +1,8 @@
 # MonteCarloPi-Estimation
 
-Monte Carlo Pi Estimation in Julia and SageMath.
+Monte Carlo Pi Estimation in Julia, SageMath, and Mojo.
 
-This project provides a program that uses the Monte Carlo method to estimate the value of pi, written in Julia and SageMath.
+This project provides programs that use the Monte Carlo method to estimate the value of pi, written in Julia, SageMath, and Mojo.
 
 ## Project Overview
 
@@ -10,7 +10,7 @@ The Monte Carlo method is a statistical technique that uses random sampling to s
 
 ## Installation
 
-To clone and run this project, you'll need [Git](https://git-scm.com) and [Julia](https://julialang.org/downloads/) or [SageMath](https://doc.sagemath.org/html/en/installation/index.html) installed on your computer. From your command line:
+To clone and run this project, you'll need [Git](https://git-scm.com) and at least one of [Julia](https://julialang.org/downloads/), [SageMath](https://doc.sagemath.org/html/en/installation/index.html), or [Mojo](https://docs.modular.com/mojo/manual/install/). From your command line:
 
 ```bash
 # Clone this repository
@@ -32,9 +32,17 @@ or
 ```bash
 sage monte_carlo_pi.sage
 ```
+or
+```bash
+mojo monte_carlo_pi.mojo
+```
 
 
-This command runs the program and outputs the approximate value of pi.
+Each program reports the estimated value of π and the elapsed time for the calculation.
+
+## Comparing Performance
+
+All three implementations use 100 million iterations and report the time spent estimating π, excluding startup time. Run them on the same machine and runtime environment for a meaningful comparison; results may vary between runs.
 
 ## How to Run Using Docker
 
@@ -60,3 +68,14 @@ docker run -it --rm montecarlopi-estimation
 This command runs a Docker container using the montecarlopi-estimation image. The container will be automatically deleted after it is stopped.
 
 You can execute the above two commands together by running `./run.sh`.
+
+## How to Run Mojo Using Podman
+
+Build the Mojo container with Podman using the provided Containerfile:
+
+```bash
+podman build -t montecarlopi-mojo -f Containerfile.mojo .
+podman run --rm -v "$PWD:/workspace:Z" -w /workspace montecarlopi-mojo mojo monte_carlo_pi.mojo
+```
+
+`Containerfile.mojo` starts from Ubuntu 22.04 and installs Mojo in an isolated Python 3.12 virtual environment with `uv`. The repository is mounted into the container when running the program. Optional local CA certificates can be added as `.crt` files under `certs/`.
